@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Creative Job Portal</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Login Page -->
+  <div id="loginPage" class="page active">
+    <div class="login-container">
+      <h1>Welcome to JobPortal</h1>
+      <input type="text" id="username" placeholder="Enter your username">
+      <input type="password" id="password" placeholder="Enter your password">
+      <button onclick="login()">Login</button>
+      <p id="loginError"></p>
+    </div>
+  </div>
+
+  <!-- Job Listings Page -->
+  <div id="jobsPage" class="page">
+    <nav>
+      <h1>JobPortal</h1>
+      <button onclick="logout()">Logout</button>
+    </nav>
+
+    <div class="hero">
+      <h2>Find Your Dream Job 🚀</h2>
+      <p>Search jobs from top companies worldwide</p>
+
+      <div class="search-box">
+        <input type="text" id="search" placeholder="Search job title...">
+        <button onclick="searchJobs()">Search</button>
+      </div>
+    </div>
+
+    <div class="jobs" id="jobList"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
